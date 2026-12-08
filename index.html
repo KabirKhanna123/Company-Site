@@ -118,6 +118,15 @@ section.block { padding: 96px 0; }
 .frame img { border-radius: 8px; width: 100%; }
 .frame figcaption { font-size: 12.5px; color: var(--fg-3); padding: 8px 6px 2px; }
 
+/* Feature sections: short copy over a large screenshot */
+.feature { display: block; }
+.feature + .feature { margin-top: 110px; }
+.f-copy { max-width: 760px; margin: 0 auto 32px; text-align: center; }
+.f-copy > p { margin-left: auto; margin-right: auto; max-width: 56ch; }
+.chips { list-style: none; margin: 20px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.chips li { font-size: 14px; font-weight: 500; color: var(--fg); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 6px 13px; }
+.feature .frame { max-width: 1160px; margin: 0 auto; padding: 10px; }
+.fine { margin-top: 14px !important; }
 /* Alerts list */
 .alerts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 22px; margin: 22px 0 0; padding: 0; list-style: none; }
 .alerts li { font-size: 14.5px; color: var(--fg-2); display: flex; gap: 10px; align-items: baseline; }
@@ -244,8 +253,8 @@ footer a:hover { color: #fff; }
     <div class="wrap">
       <div class="sec-head center">
         <span class="kicker">One view of your business</span>
-        <h2>Everything that moves your numbers, on one screen.</h2>
-        <p>The Command Center puts your performance, what competitors changed and the next best actions side by side, so every morning starts with a clear picture.</p>
+        <h2>One place for the whole picture.</h2>
+        <p>Your business, your competitors and your next opportunities — connected.</p>
       </div>
       <div class="pillars">
         <a class="pillar" href="#business">
@@ -270,12 +279,8 @@ footer a:hover { color: #fff; }
         <div class="f-copy">
           <span class="kicker">Business Intelligence</span>
           <h3>Know exactly how your business is doing.</h3>
-          <p>Connect your store or upload a spreadsheet. Sentri turns it into clear answers, updated every day.</p>
-          <ul class="f-list">
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-5"/></svg></span><span><b>Sales.</b> Revenue, orders, average order and units, with trends and a projection.</span></li>
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/></svg></span><span><b>Products and inventory.</b> Best sellers, items that stopped selling, and stock about to run out.</span></li>
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span><b>Customers and operations.</b> Where your customers are, and where your team’s time goes each week.</span></li>
-          </ul>
+          <p>Connect your store or upload a spreadsheet. Clear answers, updated daily.</p>
+          <ul class="chips"><li>Sales</li><li>Products and inventory</li><li>Customers and operations</li></ul>
         </div>
         <figure class="frame" style="margin:0">
           <img src="/img/sales.webp" width="1600" height="807" alt="Sales page with net sales, orders, average order and units sold for the last 30 days, and a daily sales chart">
@@ -283,17 +288,13 @@ footer a:hover { color: #fff; }
         </figure>
       </div>
 
-      <div class="feature flip" id="market">
+      <div class="feature" id="market">
         <div class="f-copy">
           <span class="kicker">Market Intelligence</span>
           <h3>See every competitor move, the day it happens.</h3>
-          <p>Sentri reads each competitor’s online store every day and keeps the history. The longer it runs, the more it can tell you.</p>
-          <ul class="f-list">
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 12h16M12 4v16"/></svg></span><span><b>Prices and position.</b> Every rise and cut, and how far above or below you each competitor sits on matching products.</span></li>
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><span><b>Sales and stock.</b> When they run a sale, sell out or restock — and when their next sale is likely.</span></li>
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12l4 4 10-10"/></svg></span><span><b>Matched to you.</b> Their products paired with yours, so a change on something you sell stands out.</span></li>
-          </ul>
-          <p class="fine">Daily competitor tracking works with stores built on Shopify today.</p>
+          <p>Every price change, sale and stock-out, recorded daily — with the history to spot patterns.</p>
+          <ul class="chips"><li>Prices and position</li><li>Sales and stock</li><li>Matched to you</li></ul>
+          <p class="fine">Competitor tracking currently covers stores built on Shopify. Your own data can come from any of the sources above.</p>
         </div>
         <figure class="frame" style="margin:0">
           <img src="/img/competitors.webp" width="1600" height="1096" alt="Competitors page with days tracked, price changes recorded, a competitor’s sale pattern and each competitor’s price position against yours">
@@ -305,11 +306,8 @@ footer a:hover { color: #fff; }
         <div class="f-copy">
           <span class="kicker">AI Transformation</span>
           <h3>Find where AI pays off in your business.</h3>
-          <p>A short assessment of how you work, combined with your data, shows which AI changes are worth making first.</p>
-          <ul class="f-list">
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><span><b>Ranked by value and effort.</b> Across support, operations, marketing, management and finance.</span></li>
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h10M4 18h7"/></svg></span><span><b>Sourced, not guessed.</b> Each recommendation shows where its figures came from and when.</span></li>
-          </ul>
+          <p>A short assessment plus your data shows which AI changes are worth making first.</p>
+          <ul class="chips"><li>Ranked by value and effort</li><li>Sourced, not guessed</li></ul>
         </div>
         <figure class="frame" style="margin:0">
           <img src="/img/opportunities.webp" width="1600" height="1096" alt="Opportunities page with pricing, competitor and AI recommendations, each showing its sources and a step-by-step plan">
@@ -340,18 +338,17 @@ footer a:hover { color: #fff; }
 
   <section class="block">
     <div class="wrap">
-      <div class="feature flip" id="alerts">
+      <div class="feature" id="alerts">
         <div class="f-copy">
           <span class="kicker">Emails and alerts</span>
           <h3>Hear about it the morning it happens.</h3>
-          <p>Each person picks the alerts worth an email. Everything else waits in the dashboard.</p>
-          <ul class="alerts">
+          <p>Everyone picks the alerts worth an email. Plus a Monday brief with last week’s biggest changes and one thing to do.</p>
+          <ul class="chips">
             <li>Competitor price changes</li><li>Competitor stock-outs and restocks</li>
             <li>Competitor sales starting or likely soon</li><li>New competitor products</li>
             <li>Your stock running low or sold out</li><li>Unusual sales days</li>
             <li>Industry news</li><li>Actions assigned to you</li>
           </ul>
-          <p class="mon"><b>Every Monday:</b> a short brief with last week’s biggest changes and one thing to do.</p>
         </div>
         <figure class="frame" style="margin:0">
           <img src="/img/bell.webp" width="1600" height="1387" alt="Alerts panel listing a competitor price cut, an industry news story and a product running low">
