@@ -127,6 +127,44 @@ section.block { padding: 96px 0; }
 .chips li { font-size: 14px; font-weight: 500; color: var(--fg); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 6px 13px; }
 .feature .frame { max-width: 1160px; margin: 0 auto; padding: 10px; }
 .fine { margin-top: 14px !important; }
+/* Value chain */
+.vchain { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); gap: 12px; align-items: stretch; }
+.vc { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+.vc-k { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-lite); color: var(--accent); font-size: 13px; font-weight: 700; }
+.vc h3 { font-size: 17px; }
+.vc p { font-size: 14px; color: var(--fg-2); }
+.vc-sentri { background: var(--navy); border-color: var(--navy); }
+.vc-sentri h3 { color: #fff; } .vc-sentri p { color: var(--on-navy-2); } .vc-sentri .vc-k { background: var(--accent); color: #fff; }
+.vc-out { border-color: rgba(22,163,106,.35); background: #f2fbf6; } .vc-out .vc-k { background: #dcf3e7; color: var(--good); }
+.vc-arrow { display: grid; place-items: center; color: var(--fg-3); }
+.vc-arrow svg { width: 20px; height: 20px; }
+.insight-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; align-items: center; margin-top: 72px; }
+.insight-copy h3 { font-size: 24px; }
+.insight-steps { margin: 18px 0 0; padding: 0; list-style: none; counter-reset: s; display: flex; flex-direction: column; gap: 12px; }
+.insight-steps li { counter-increment: s; display: grid; grid-template-columns: 26px minmax(0,1fr); gap: 10px; font-size: 15.5px; color: var(--fg-2); }
+.insight-steps li::before { content: counter(s); width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--accent); color: var(--accent); font-size: 12.5px; font-weight: 700; display: grid; place-items: center; margin-top: 1px; }
+.insight-steps b { color: var(--fg); font-weight: 600; }
+.insight { margin: 0; }
+.ins-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px; box-shadow: 0 30px 60px -30px rgba(16,27,45,.3); display: flex; flex-direction: column; gap: 12px; }
+.ins-tag { align-self: flex-start; font-size: 11.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--warn); background: #fdf1e8; border-radius: 6px; padding: 3px 8px; }
+.ins-title { font-weight: 600; font-size: 17px; line-height: 1.35; }
+.ins-line { display: grid; grid-template-columns: 70px minmax(0,1fr); gap: 4px 10px; font-size: 14.5px; color: var(--fg-2); padding: 10px 12px; border-radius: 10px; background: var(--surface-2); }
+.ins-line b { color: var(--fg); font-weight: 600; }
+.ins-line em { grid-column: 2; font-style: normal; font-size: 12px; color: var(--fg-3); }
+.ins-side { grid-row: span 2; align-self: start; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; padding: 3px 0; text-align: center; border-radius: 6px; }
+.ins-side.out { background: #fdf1e8; color: var(--warn); } .ins-side.in { background: var(--accent-lite); color: var(--accent); }
+.ins-foot { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 12px; font-size: 13px; color: var(--fg-3); }
+.ins-btns { display: flex; gap: 6px; } .ins-btns i { font-style: normal; font-size: 12.5px; font-weight: 600; color: var(--fg); border: 1px solid var(--border); border-radius: 7px; padding: 5px 9px; }
+.ins-btns i.pri { background: var(--accent); border-color: var(--accent); color: #fff; }
+.insight figcaption { font-size: 12.5px; color: var(--fg-3); padding: 10px 4px 0; }
+.ex-h { margin-top: 22px; font-size: 13px; font-weight: 600; color: var(--fg-3); text-transform: uppercase; letter-spacing: .05em; }
+.chips.ex { margin-top: 10px; } .chips.ex li { background: var(--accent-lite); border-color: transparent; color: var(--accent-dark); }
+@media (max-width: 960px) {
+  .vchain { grid-template-columns: minmax(0,1fr); }
+  .vc-arrow { transform: rotate(90deg); }
+  .insight-row { grid-template-columns: minmax(0,1fr); gap: 28px; margin-top: 56px; }
+}
+
 /* Alerts list */
 .alerts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 22px; margin: 22px 0 0; padding: 0; list-style: none; }
 .alerts li { font-size: 14.5px; color: var(--fg-2); display: flex; gap: 10px; align-items: baseline; }
@@ -253,7 +291,7 @@ footer a:hover { color: #fff; }
     <div class="wrap">
       <div class="hero-copy">
         <h1>Understand your business. Outsmart your competition. Put AI to work.</h1>
-        <p class="lede">Sentri brings your sales, your competitors and your AI opportunities into one place — then helps you act on them and measure what changed.</p>
+        <p class="lede">Sentri connects what’s happening inside your business with what’s happening in your market, tells you what to do about it, and measures whether it worked.</p>
         <ul class="pills" aria-label="What Sentri covers"><li>Business Intelligence</li><li>Market Intelligence</li><li>AI Transformation</li></ul>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://sentri-app-mocha.vercel.app/#signup">Get started with Sentri</a>
@@ -278,23 +316,37 @@ footer a:hover { color: #fff; }
   <section class="block">
     <div class="wrap">
       <div class="sec-head center">
-        <span class="kicker">One view of your business</span>
-        <h2>One place for the whole picture.</h2>
-        <p>Your business, your competitors and your next opportunities — connected.</p>
+        <span class="kicker">How Sentri creates value</span>
+        <h2>Inside and outside your business, connected.</h2>
+        <p>Most tools show you one side. Sentri puts them together and tells you what to do.</p>
       </div>
-      <div class="pillars">
-        <a class="pillar" href="#business">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
-          <h3>Business Intelligence</h3><p>Sales, products, inventory, customers and operations.</p><span class="more">Your business →</span>
-        </a>
-        <a class="pillar" href="#market">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/></svg></span>
-          <h3>Market Intelligence</h3><p>Competitor prices, products, sales and stock, tracked daily.</p><span class="more">Your market →</span>
-        </a>
-        <a class="pillar" href="#ai">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span>
-          <h3>AI Transformation</h3><p>Find opportunities, put them into action and measure the impact.</p><span class="more">Your AI plan →</span>
-        </a>
+      <div class="vchain">
+        <div class="vc "><span class="vc-k">1</span><h3>Your business</h3><p>Sales · Products · Inventory · Customers</p></div><span class="vc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <div class="vc "><span class="vc-k">2</span><h3>Your market</h3><p>Competitor prices · Sales · Stock · New products</p></div><span class="vc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <div class="vc vc-sentri"><span class="vc-k">3</span><h3>Sentri connects them</h3><p>Finds what changed · Spots opportunities · Recommends next steps</p></div><span class="vc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <div class="vc vc-out"><span class="vc-k">4</span><h3>Better results</h3><p>Clearer decisions · AI put to work · Measured impact</p></div>
+      </div>
+
+      <div class="insight-row">
+        <div class="insight-copy">
+          <h3>What that looks like in practice</h3>
+          <ol class="insight-steps">
+            <li><span><b>What changed outside.</b> A competitor raised its price on a product you sell.</span></li>
+            <li><span><b>What it means inside.</b> Your sales and stock on the matching product, side by side.</span></li>
+            <li><span><b>What to do.</b> A step-by-step plan you can assign or turn into a project.</span></li>
+            <li><span><b>Did it work.</b> Mark it done and Sentri compares your sales before and after.</span></li>
+          </ol>
+        </div>
+        <figure class="insight">
+          <div class="ins-card">
+            <span class="ins-tag">Competitor move</span>
+            <p class="ins-title">Summit Supply raised a price on a product competing with your Merino Wool Hiking Socks</p>
+            <div class="ins-line"><span class="ins-side out">Outside</span><span>Merino Hiking Socks (4 Pack): <b>$44.00 → $52.00</b> (+18.2%), Nov 17</span><em>Competitor sites</em></div>
+            <div class="ins-line"><span class="ins-side in">Inside</span><span>Your sales: <b>72 units, $2,592</b> in the last 30 days · 60 in stock</span><em>Your spreadsheets</em></div>
+            <div class="ins-foot"><span>4-step plan</span><span class="ins-btns"><i>To-do</i><i>I did this</i><i class="pri">Create project</i></span></div>
+          </div>
+          <figcaption>Example insight from a sample workspace</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -334,9 +386,11 @@ footer a:hover { color: #fff; }
           <h3>Find where AI pays off in your business.</h3>
           <p>A short assessment plus your data shows which AI changes are worth making first.</p>
           <ul class="chips"><li>Ranked by value and effort</li><li>Sourced, not guessed</li></ul>
+          <p class="ex-h">Examples Sentri suggests</p>
+          <ul class="chips ex"><li>Customer support assistant</li><li>Inventory forecasting and reorder alerts</li><li>Product descriptions</li><li>Abandoned-cart emails</li><li>Automated weekly reporting</li><li>Invoice and bookkeeping automation</li></ul>
         </div>
         <figure class="frame" style="margin:0">
-          <img src="/img/opportunities.webp" width="1600" height="1096" alt="Opportunities page with pricing, competitor and AI recommendations, each showing its sources and a step-by-step plan">
+          <img src="/img/opportunities.webp" width="1600" height="1081" alt="Opportunities page with pricing, competitor and AI recommendations, each showing its sources and a step-by-step plan">
           <figcaption>Example workspace · sample data</figcaption>
         </figure>
       </div>
