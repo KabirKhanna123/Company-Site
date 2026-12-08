@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sentri — Competitor and business intelligence for online stores</title>
-<meta name="description" content="Sentri checks your competitors' stores every day, reads your own sales and stock, and turns the changes into clear next steps — in one dashboard and a Monday email.">
-<meta property="og:title" content="Sentri — See every competitor move. Know what to do next.">
-<meta property="og:description" content="Daily competitor tracking, your sales and stock in one place, and AI recommendations with the numbers behind them.">
+<title>Sentri — Business intelligence, market intelligence and AI</title>
+<meta name="description" content="Sentri brings your sales, your competitors and your AI opportunities into one place, then helps you act on them and measure what changed.">
+<meta property="og:title" content="Sentri — Understand your business. Outsmart your competition. Put AI to work.">
+<meta property="og:description" content="Business intelligence, daily competitor tracking and AI opportunities you can act on and measure.">
 <meta property="og:image" content="/img/command.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233978e8'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='18' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,7 +56,7 @@ p { margin: 0; }
 .hero .wrap { position: relative; }
 .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #8fb3f5; }
 .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--good); box-shadow: 0 0 0 4px rgba(22,163,106,.18); }
-.hero h1 { font-size: clamp(36px, 5.6vw, 62px); line-height: 1.06; color: #fff; max-width: 15ch; margin: 18px auto 0; font-weight: 700; }
+.hero h1 { font-size: clamp(34px, 5.2vw, 60px); line-height: 1.07; color: #fff; max-width: 20ch; margin: 18px auto 0; font-weight: 700; }
 .hero-copy { text-align: center; }
 .hero .lede { font-size: clamp(17px, 2vw, 19.5px); color: var(--on-navy-2); max-width: 60ch; margin: 22px auto 0; }
 .hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
@@ -84,6 +84,16 @@ section.block { padding: 96px 0; }
 /* Pillars */
 .pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .pillar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 12px; }
+.pillars a.pillar { text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
+.pillars a.pillar:hover { border-color: var(--accent); transform: translateY(-2px); }
+.pillar .more { margin-top: auto; padding-top: 6px; font-size: 14.5px; font-weight: 600; color: var(--accent); }
+.pills { list-style: none; margin: 26px 0 0; padding: 0; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.pills li { font-size: 13.5px; font-weight: 600; color: #cfdcf3; border: 1px solid rgba(143,179,245,.35); background: rgba(57,120,232,.12); border-radius: 999px; padding: 6px 13px; }
+.fine { margin-top: 18px; font-size: 13.5px; color: var(--fg-3); }
+.step a { color: #8fb3f5; }
+.steps.dim .step::before { display: none; }
+.frame.on-dark { margin: 32px 0 0; border-color: var(--navy-line); background: var(--navy-2); }
+.frame.on-dark figcaption { color: var(--on-navy-2); }
 .pillar .ico { width: 42px; height: 42px; border-radius: 11px; display: grid; place-items: center; background: var(--accent-lite); color: var(--accent); }
 .pillar .ico svg { width: 22px; height: 22px; }
 .pillar h3 { font-size: 20px; }
@@ -190,8 +200,9 @@ footer a:hover { color: #fff; }
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Sentri home"><span class="mark" aria-hidden="true">S</span>Sentri</a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#product">Product</a>
-      <a href="#alerts">Alerts</a>
+      <a href="#business">Business</a>
+      <a href="#market">Market</a>
+      <a href="#ai">AI</a>
       <a href="#how">How it works</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -206,18 +217,18 @@ footer a:hover { color: #fff; }
   <section class="hero">
     <div class="wrap">
       <div class="hero-copy">
-        <span class="eyebrow">Competitor and business intelligence</span>
-        <h1>See every competitor move. Know what to do next.</h1>
-        <p class="lede">Sentri checks your competitors’ stores every day, reads your own sales and stock, and turns what changed into clear next steps — in one dashboard and a Monday email.</p>
+        <h1>Understand your business. Outsmart your competition. Put AI to work.</h1>
+        <p class="lede">Sentri brings your sales, your competitors and your AI opportunities into one place — then helps you act on them and measure what changed.</p>
+        <ul class="pills" aria-label="What Sentri covers"><li>Business Intelligence</li><li>Market Intelligence</li><li>AI Transformation</li></ul>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://sentri-app-mocha.vercel.app/#signup">Create your account</a>
+          <a class="btn btn-primary" href="https://sentri-app-mocha.vercel.app/#signup">Get started with Sentri</a>
           <a class="btn btn-ghost" href="#contact">Talk to us</a>
         </div>
         <p class="hero-note">Your dashboard is ready the moment you sign up. Data fills in within a day.</p>
       </div>
       <div class="shot">
-        <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Example workspace · sample data</span></div>
-        <img src="/img/command.webp" width="1920" height="1200" alt="Sentri Command Center showing net sales, orders, a business performance chart, market activity and Sentri’s top insights for a sample store">
+        <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Command Center · example workspace with sample data</span></div>
+        <img src="/img/command.webp" width="1920" height="1200" alt="Sentri Command Center for a sample store: net sales, orders, AI opportunities, a business performance chart, market activity and Sentri’s top insights">
       </div>
     </div>
   </section>
@@ -229,72 +240,107 @@ footer a:hover { color: #fff; }
     </div>
   </div>
 
-  <section class="block" id="product">
+  <section class="block">
     <div class="wrap">
-      <div class="sec-head">
-        <span class="kicker">One place for the whole picture</span>
-        <h2>Your market, your business, and where AI fits in.</h2>
-        <p>Most tools show you your own numbers. Sentri puts them next to what your competitors are doing, every day.</p>
+      <div class="sec-head center">
+        <span class="kicker">One view of your business</span>
+        <h2>Everything that moves your numbers, on one screen.</h2>
+        <p>The Command Center puts your performance, what competitors changed and the next best actions side by side, so every morning starts with a clear picture.</p>
       </div>
       <div class="pillars">
-        <article class="pillar">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/></svg></span>
-          <h3>Market Intelligence</h3>
-          <p>Every competitor product, price and stock level, recorded daily.</p>
-          <ul><li>Price rises, cuts and sales as they happen</li><li>Stock-outs, restocks and new products</li><li>Your price position on like-for-like products</li><li>Sale patterns and when the next one is likely</li></ul>
-        </article>
-        <article class="pillar">
+        <a class="pillar" href="#business">
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
-          <h3>My Business</h3>
-          <p>Sales, products, inventory and customers from your store or spreadsheets.</p>
-          <ul><li>Daily sales with trend and projection</li><li>Best sellers and slow movers</li><li>Items about to run out</li><li>Where your customers are</li></ul>
-        </article>
-        <article class="pillar">
+          <h3>Business Intelligence</h3><p>Sales, products, inventory, customers and operations.</p><span class="more">Your business →</span>
+        </a>
+        <a class="pillar" href="#market">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/></svg></span>
+          <h3>Market Intelligence</h3><p>Competitor prices, products, sales and stock, tracked daily.</p><span class="more">Your market →</span>
+        </a>
+        <a class="pillar" href="#ai">
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span>
-          <h3>AI Transformation</h3>
-          <p>A short assessment of how you work, then the AI changes worth making.</p>
-          <ul><li>Opportunities ranked by value and effort</li><li>A step-by-step plan for each one</li><li>Track projects and measure the result</li><li>Ask Sentri questions about your data</li></ul>
-        </article>
+          <h3>AI Transformation</h3><p>Find opportunities, put them into action and measure the impact.</p><span class="more">Your AI plan →</span>
+        </a>
       </div>
     </div>
   </section>
 
   <section class="block" style="padding-top:0">
     <div class="wrap">
-      <div class="feature">
+      <div class="feature" id="business">
         <div class="f-copy">
-          <span class="kicker">Competitor history</span>
-          <h3>A record of every change, building from day one.</h3>
-          <p>Sentri reads each competitor’s storefront every day and keeps the history. The longer it runs, the more it can tell you.</p>
+          <span class="kicker">Business Intelligence</span>
+          <h3>Know exactly how your business is doing.</h3>
+          <p>Connect your store or upload a spreadsheet. Sentri turns it into clear answers, updated every day.</p>
           <ul class="f-list">
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 12h16M12 4v16"/></svg></span><span><b>Price position.</b> How far above or below you each competitor sits on matching products.</span></li>
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><span><b>Sale patterns.</b> How often a competitor runs a sale, and when the next one is likely.</span></li>
+            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-5"/></svg></span><span><b>Sales.</b> Revenue, orders, average order and units, with trends and a projection.</span></li>
+            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/></svg></span><span><b>Products and inventory.</b> Best sellers, items that stopped selling, and stock about to run out.</span></li>
+            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span><b>Customers and operations.</b> Where your customers are, and where your team’s time goes each week.</span></li>
+          </ul>
+        </div>
+        <figure class="frame" style="margin:0">
+          <img src="/img/sales.webp" width="1600" height="807" alt="Sales page with net sales, orders, average order and units sold for the last 30 days, and a daily sales chart">
+          <figcaption>Example workspace · sample data</figcaption>
+        </figure>
+      </div>
+
+      <div class="feature flip" id="market">
+        <div class="f-copy">
+          <span class="kicker">Market Intelligence</span>
+          <h3>See every competitor move, the day it happens.</h3>
+          <p>Sentri reads each competitor’s online store every day and keeps the history. The longer it runs, the more it can tell you.</p>
+          <ul class="f-list">
+            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 12h16M12 4v16"/></svg></span><span><b>Prices and position.</b> Every rise and cut, and how far above or below you each competitor sits on matching products.</span></li>
+            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><span><b>Sales and stock.</b> When they run a sale, sell out or restock — and when their next sale is likely.</span></li>
             <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12l4 4 10-10"/></svg></span><span><b>Matched to you.</b> Their products paired with yours, so a change on something you sell stands out.</span></li>
           </ul>
+          <p class="fine">Daily competitor tracking works with stores built on Shopify today.</p>
         </div>
         <figure class="frame" style="margin:0">
-          <img src="/img/competitors.webp" width="1600" height="1096" alt="Competitors page with days tracked, price changes recorded, a sale pattern for one competitor and each competitor’s price position against yours">
+          <img src="/img/competitors.webp" width="1600" height="1096" alt="Competitors page with days tracked, price changes recorded, a competitor’s sale pattern and each competitor’s price position against yours">
           <figcaption>Example workspace · sample data</figcaption>
         </figure>
       </div>
 
-      <div class="feature flip">
+      <div class="feature" id="ai">
         <div class="f-copy">
-          <span class="kicker">Recommendations</span>
-          <h3>Advice with the numbers behind it.</h3>
-          <p>Every recommendation shows where its figures came from and when. No vague tips.</p>
+          <span class="kicker">AI Transformation</span>
+          <h3>Find where AI pays off in your business.</h3>
+          <p>A short assessment of how you work, combined with your data, shows which AI changes are worth making first.</p>
           <ul class="f-list">
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><span><b>Act on it.</b> Add it to your to-dos, assign it to a teammate, or turn it into a project.</span></li>
-            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-5"/></svg></span><span><b>See if it worked.</b> Mark it done and Sentri compares your sales before and after.</span></li>
+            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></span><span><b>Ranked by value and effort.</b> Across support, operations, marketing, management and finance.</span></li>
+            <li><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h10M4 18h7"/></svg></span><span><b>Sourced, not guessed.</b> Each recommendation shows where its figures came from and when.</span></li>
           </ul>
         </div>
         <figure class="frame" style="margin:0">
-          <img src="/img/opportunities.webp" width="1600" height="1096" alt="Opportunities page with pricing, competitor and AI recommendations, each with its sources and buttons to add a to-do, mark done or create a project">
+          <img src="/img/opportunities.webp" width="1600" height="1096" alt="Opportunities page with pricing, competitor and AI recommendations, each showing its sources and a step-by-step plan">
           <figcaption>Example workspace · sample data</figcaption>
         </figure>
       </div>
+    </div>
+  </section>
 
-      <div class="feature" id="alerts">
+  <section class="block band">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="kicker">From insight to implementation</span>
+        <h2>Don’t just find opportunities. Put them into action.</h2>
+        <p>Every recommendation becomes a plan you can run and a result you can see.</p>
+      </div>
+      <div class="steps dim">
+        <div class="step"><h3>Discover</h3><p>Spot slow sellers, pricing gaps, competitor moves and repetitive work that AI can take on.</p></div>
+        <div class="step"><h3>Implement</h3><p>Each opportunity comes with a step-by-step plan. Turn it into a project, assign an owner, and ask Sentri AI for help as you build. Want hands-on help? <a href="#contact">Talk to us.</a></p></div>
+        <div class="step"><h3>Measure</h3><p>Mark a change as done and Sentri compares your sales before and after. Estimates, measured results and savings you confirm are always kept apart.</p></div>
+      </div>
+      <figure class="frame on-dark">
+        <img src="/img/impact.webp" width="1600" height="321" alt="Changes you made: a price change on a sample product measured against sales before and after it was made">
+        <figcaption>Business Impact · example workspace with sample data</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="feature flip" id="alerts">
         <div class="f-copy">
           <span class="kicker">Emails and alerts</span>
           <h3>Hear about it the morning it happens.</h3>
@@ -308,7 +354,7 @@ footer a:hover { color: #fff; }
           <p class="mon"><b>Every Monday:</b> a short brief with last week’s biggest changes and one thing to do.</p>
         </div>
         <figure class="frame" style="margin:0">
-          <img src="/img/bell.webp" width="1600" height="1387" alt="Alerts panel open over the Command Center, listing a competitor price cut and a product running low">
+          <img src="/img/bell.webp" width="1600" height="1387" alt="Alerts panel listing a competitor price cut, an industry news story and a product running low">
           <figcaption>Example workspace · sample data</figcaption>
         </figure>
       </div>
@@ -326,30 +372,17 @@ footer a:hover { color: #fff; }
         <div class="step"><h3>Bring your data</h3><p>Connect Shopify, WooCommerce or BigCommerce — or upload a spreadsheet of products, sales or customers. A template is included.</p></div>
         <div class="step"><h3>Add your competitors</h3><p>Paste their store addresses. Sentri starts reading them that day and builds the history from there.</p></div>
       </div>
-      <p class="band-note"><b>Your dashboard is ready right away.</b> The first full data update lands within a day.</p>
+      <p class="band-note"><b>Your dashboard is ready right away.</b> The first full data update lands within a day. Invite your team, and everyone chooses their own alerts.</p>
     </div>
   </section>
 
-  <section class="block">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="kicker">Built for teams</span>
-        <h2>Everyone on the same page.</h2>
-      </div>
-      <div class="trio">
-        <div><h3>Invite your team</h3><p>Everyone sees the same workspace and chooses their own email alerts.</p></div>
-        <div><h3>Assign the work</h3><p>Turn any recommendation into a to-do and assign it. They get an email straight away.</p></div>
-        <div><h3>Ask Sentri</h3><p>Ask questions in plain English and get answers drawn from your workspace’s data.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="faq" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <section class="block" id="faq" style="background:var(--surface);border-bottom:1px solid var(--border)">
     <div class="wrap">
       <div class="sec-head center"><span class="kicker">FAQ</span><h2>Questions, answered.</h2></div>
       <div class="faq">
-        <details><summary>Do I need Shopify?</summary><p>No. Sentri connects to Shopify, WooCommerce and BigCommerce. If you sell somewhere else or keep records in spreadsheets, upload a CSV or Excel file instead. You don’t have to fill in every column — whatever you add gets analysed.</p></details>
-        <details><summary>Which competitors can Sentri track?</summary><p>Sentri reads competitors’ public online storefronts once a day. Today that covers stores built on Shopify. Tell us about others you want to follow and we’ll look at adding them.</p></details>
+        <details><summary>What can I connect?</summary><p>Your own business data can come from Shopify, WooCommerce or BigCommerce, or from CSV and Excel spreadsheets — so you can use Sentri wherever you sell. You don’t have to fill in every column; whatever you add gets analysed.</p></details>
+        <details><summary>Which competitors can Sentri track?</summary><p>Daily competitor tracking reads public online storefronts, and today that covers stores built on Shopify. This is separate from your own data, which can come from any of the sources above. Tell us about other competitors you want to follow and we’ll look at adding them.</p></details>
+        <details><summary>Does Sentri build the AI solutions for me?</summary><p>Every opportunity comes with a step-by-step plan, project tracking and Sentri AI to help as you go. If you’d like hands-on help putting something in place, talk to us.</p></details>
         <details><summary>How fresh is the data?</summary><p>Competitor stores and connected sales channels update once a day. Spreadsheet data updates whenever you upload a new file.</p></details>
         <details><summary>Who can see my data?</summary><p>Only the people in your workspace. Each workspace is kept separate, and you control who is invited.</p></details>
         <details><summary>How much does it cost?</summary><p>Get in touch and we’ll walk you through plans for your business.</p></details>
@@ -361,10 +394,10 @@ footer a:hover { color: #fff; }
     <div class="wrap contact">
       <div class="sec-head">
         <span class="kicker">Get started</span>
-        <h2>See what your competitors changed this week.</h2>
+        <h2>See your business, your market and your next move.</h2>
         <p>Create an account and look around today, or send us a note and we’ll set it up with you.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="https://sentri-app-mocha.vercel.app/#signup">Create your account</a>
+          <a class="btn btn-primary" href="https://sentri-app-mocha.vercel.app/#signup">Get started with Sentri</a>
           <a class="btn btn-ghost" href="https://sentri-app-mocha.vercel.app/">Sign in</a>
         </div>
       </div>
@@ -373,8 +406,8 @@ footer a:hover { color: #fff; }
           <label>Name<input name="name" autocomplete="name" required></label>
           <label>Work email<input name="email" type="email" autocomplete="email" required></label>
         </div>
-        <label>Company website<input name="company" autocomplete="url" placeholder="yourstore.com"></label>
-        <label>What would you like to know?<textarea name="message" required></textarea></label>
+        <label>Company website<input name="company" autocomplete="url" placeholder="yourcompany.com"></label>
+        <label>What would you like help with?<textarea name="message" required></textarea></label>
         <input type="hidden" name="_subject" value="Sentri website enquiry">
         <button class="btn btn-primary" type="submit">Send message</button>
         <p class="form-msg" id="form-msg" role="status"></p>
@@ -387,7 +420,7 @@ footer a:hover { color: #fff; }
   <div class="wrap">
     <a class="brand" href="#top"><span class="mark" aria-hidden="true">S</span>Sentri</a>
     <span>© <span id="yr">2026</span> Sentri</span>
-    <nav aria-label="Footer"><a href="#product">Product</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="https://sentri-app-mocha.vercel.app/">Sign in</a></nav>
+    <nav aria-label="Footer"><a href="#business">Business</a><a href="#market">Market</a><a href="#ai">AI</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="https://sentri-app-mocha.vercel.app/">Sign in</a></nav>
   </div>
 </footer>
 
