@@ -165,6 +165,16 @@ section.block { padding: 96px 0; }
   .insight-row { grid-template-columns: minmax(0,1fr); gap: 28px; margin-top: 56px; }
 }
 
+/* Problems table */
+.pr-table { max-width: 960px; margin: 0 auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.pr-row { display: grid; grid-template-columns: minmax(0, 4fr) 32px minmax(0, 7fr); gap: 12px; align-items: center; padding: 18px 24px; border-top: 1px solid var(--border); }
+.pr-row:first-child { border-top: 0; }
+.pr-head { background: var(--surface-2); padding-top: 12px; padding-bottom: 12px; font-size: 12.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--fg-3); }
+.pr-prob { font-weight: 600; font-size: 16px; }
+.pr-arrow { color: var(--accent); font-weight: 600; text-align: center; }
+.pr-fix { color: var(--fg-2); font-size: 15px; }
+@media (max-width: 760px) { .pr-row { grid-template-columns: minmax(0,1fr); gap: 4px; } .pr-arrow, .pr-head { display: none; } .pr-head + .pr-row { border-top: 0; } }
+
 /* Alerts list */
 .alerts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 22px; margin: 22px 0 0; padding: 0; list-style: none; }
 .alerts li { font-size: 14.5px; color: var(--fg-2); display: flex; gap: 10px; align-items: baseline; }
@@ -317,7 +327,7 @@ footer a:hover { color: #fff; }
     <div class="wrap">
       <div class="sec-head center">
         <span class="kicker">How Sentri creates value</span>
-        <h2>Inside and outside your business, connected.</h2>
+        <h2>Your business. Your market. Your next opportunity.</h2>
         <p>Most tools show you one side. Sentri puts them together and tells you what to do.</p>
       </div>
       <div class="vchain">
@@ -347,6 +357,19 @@ footer a:hover { color: #fff; }
           </div>
           <figcaption>Example insight from a sample workspace</figcaption>
         </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="outcomes" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="kicker">What it’s for</span>
+        <h2>Problems Sentri helps you fix.</h2>
+      </div>
+      <div class="pr-table" role="table" aria-label="Business problems and how Sentri helps">
+        <div class="pr-row pr-head" role="row"><p>The problem</p><span></span><p>How Sentri helps</p></div>
+        <div class="pr-row"><p class="pr-prob">Losing sales to competitors</p><span class="pr-arrow" aria-hidden="true">→</span><p class="pr-fix">Daily competitor prices matched to your products show where you’re undercut — and where you have room to raise.</p></div><div class="pr-row"><p class="pr-prob">Missing what competitors do</p><span class="pr-arrow" aria-hidden="true">→</span><p class="pr-fix">Alerts the morning they cut a price, start a sale, sell out or add a product.</p></div><div class="pr-row"><p class="pr-prob">Running out of best sellers</p><span class="pr-arrow" aria-hidden="true">→</span><p class="pr-fix">Low-stock warnings with how many days you have left at your current pace.</p></div><div class="pr-row"><p class="pr-prob">Cash tied up in slow stock</p><span class="pr-arrow" aria-hidden="true">→</span><p class="pr-fix">Slow sellers and products that suddenly stopped selling, flagged early.</p></div><div class="pr-row"><p class="pr-prob">Too much manual work</p><span class="pr-arrow" aria-hidden="true">→</span><p class="pr-fix">AI opportunities ranked by value and effort, each with a step-by-step plan.</p></div><div class="pr-row"><p class="pr-prob">Not sure what’s working</p><span class="pr-arrow" aria-hidden="true">→</span><p class="pr-fix">Every change you make is measured against your sales before and after.</p></div>
       </div>
     </div>
   </section>
