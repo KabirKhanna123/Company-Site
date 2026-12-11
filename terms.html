@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service · Sentri</title>
+<meta name="description" content="The terms for using Sentri, and how we handle your data.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #101b2d; --navy-line: rgba(255,255,255,.09);
+  --bg: #f3f6fa; --surface: #ffffff; --border: #e3e8ef;
+  --fg: #101b2d; --fg-2: #4b5872; --fg-3: #7d879a;
+  --on-navy: #e8edf5; --on-navy-2: #a9b4c8;
+  --accent: #3978e8; --accent-dark: #2459c2; --accent-lite: #eaf1fd; --good: #16a36a;
+  --max: 1160px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 400 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--accent); }
+h1, h2 { margin: 0; letter-spacing: -0.02em; text-wrap: balance; }
+p, ul { margin: 0; }
+.wrap { max-width: var(--max); margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.nav { position: sticky; top: 0; z-index: 50; background: rgba(16,27,45,.96); border-bottom: 1px solid var(--navy-line); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+.brand-logo { height: 36px; width: auto; }
+.nav-links { display: flex; gap: 20px; align-items: center; }
+.nav-links a { color: var(--on-navy-2); text-decoration: none; font-size: 14.5px; font-weight: 500; }
+.nav-links a:hover { color: #fff; }
+
+.doc { max-width: 760px; margin: 0 auto; padding-block: 56px 80px; }
+.doc header { margin-bottom: 32px; }
+.doc h1 { font-size: clamp(30px, 5vw, 40px); line-height: 1.15; }
+.doc .meta { color: var(--fg-3); font-size: 14px; margin-top: 10px; }
+.doc .lede { color: var(--fg-2); margin-top: 16px; }
+.toc { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; margin-bottom: 36px; }
+.toc b { font-size: 12px; letter-spacing: .07em; text-transform: uppercase; color: var(--fg-3); }
+.toc ol { margin: 8px 0 0; padding-left: 20px; columns: 2; column-gap: 28px; font-size: 14.5px; }
+.toc li { break-inside: avoid; padding: 2px 0; }
+.toc a { text-decoration: none; }
+.doc section { padding-top: 8px; margin-bottom: 30px; scroll-margin-top: 80px; }
+.doc h2 { font-size: 20px; margin-bottom: 10px; }
+.doc p + p, .doc p + ul, .doc ul + p { margin-top: 10px; }
+.doc ul { padding-left: 22px; }
+.doc li { margin: 4px 0; }
+.doc .caps { font-size: 14.5px; color: var(--fg-2); }
+
+.promise { margin-top: 44px; background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--good); border-radius: 14px; padding: 24px 26px; scroll-margin-top: 80px; }
+.promise h2 { font-size: 22px; margin-bottom: 10px; }
+.promise .big { font-size: 18px; font-weight: 600; line-height: 1.5; }
+.promise table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 14.5px; }
+.promise th, .promise td { text-align: left; padding: 9px 10px; border-top: 1px solid var(--border); vertical-align: top; }
+.promise th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--fg-3); border-top: 0; }
+.tbl { overflow-x: auto; }
+
+footer { background: var(--navy); color: var(--on-navy-2); padding: 32px 0; font-size: 14px; }
+footer .wrap { display: flex; gap: 16px 28px; align-items: center; flex-wrap: wrap; }
+footer nav { display: flex; gap: 22px; margin-left: auto; flex-wrap: wrap; }
+footer a { color: inherit; text-decoration: none; }
+footer a:hover { color: #fff; }
+footer .brand-logo { height: 32px; }
+@media (max-width: 640px) { .toc ol { columns: 1; } .nav-links a.hide-sm { display: none; } .doc { padding-block: 36px 60px; } }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="/" aria-label="Sentri home"><img class="brand-logo" src="img/sentri-logo-white.png" alt="Sentri" width="119" height="36"></a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="hide-sm" href="/#pricing">Pricing</a>
+      <a class="hide-sm" href="/#faq">FAQ</a>
+      <a href="https://sentri-app-mocha.vercel.app/">Sign in</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="doc">
+    <header>
+      <h1>Terms of Service</h1>
+      <p class="meta">Effective December 11, 2026</p>
+      <p class="lede">These terms cover your use of Sentri: the website, the app, Sentri AI and the emails we send. They’re written to be read. If anything is unclear, <a href="/#contact">ask us</a>. How we handle your data is summarised <a href="#your-data-promise">at the bottom</a>.</p>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <b>Contents</b>
+      <ol>
+        <li><a href="#agreement">Agreeing to these terms</a></li>
+        <li><a href="#service">What Sentri does</a></li>
+        <li><a href="#accounts">Accounts and workspaces</a></li>
+        <li><a href="#billing">Plans and billing</a></li>
+        <li><a href="#your-data">Your data</a></li>
+        <li><a href="#market-data">Competitor and market data</a></li>
+        <li><a href="#ai">AI features</a></li>
+        <li><a href="#use">Acceptable use</a></li>
+        <li><a href="#third-party">Connected services</a></li>
+        <li><a href="#ending">Cancelling and closing accounts</a></li>
+        <li><a href="#disclaimers">Disclaimers</a></li>
+        <li><a href="#liability">Limits on liability</a></li>
+        <li><a href="#changes">Changes to these terms</a></li>
+        <li><a href="#law">Governing law</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#your-data-promise">Our promise about your data</a></li>
+      </ol>
+    </nav>
+
+    <section id="agreement">
+      <h2>1. Agreeing to these terms</h2>
+      <p>By creating an account or using Sentri, you agree to these terms. If you use Sentri for a business, you confirm you’re allowed to accept them for that business, and “you” means the business too.</p>
+    </section>
+
+    <section id="service">
+      <h2>2. What Sentri does</h2>
+      <p>Sentri brings together your own business data (sales, products, stock), public information about your competitors and market, and AI tools that suggest and help you plan improvements. It includes dashboards, alerts, weekly emails, project tracking, optional automated workflows and an AI assistant.</p>
+      <p>We keep improving Sentri, so features may change. If we remove something central to your plan, we’ll tell you in advance.</p>
+    </section>
+
+    <section id="accounts">
+      <h2>3. Accounts and workspaces</h2>
+      <ul>
+        <li>Give accurate sign-up information and keep your password private. You’re responsible for activity under your account.</li>
+        <li>Each business has its own workspace. The workspace owner decides who is invited and can remove people at any time.</li>
+        <li>Tell us straight away if you think someone has accessed your account without permission.</li>
+      </ul>
+    </section>
+
+    <section id="billing">
+      <h2>4. Plans and billing</h2>
+      <ul>
+        <li>Paid plans are billed monthly in advance at the price shown when you subscribe. Today that’s $299 a month for Business and $599 a month for Complete.</li>
+        <li>Subscriptions renew each month until cancelled. You can cancel at any time; cancelling stops the next renewal, and you keep access until the end of the period you’ve paid for.</li>
+        <li>Fees aren’t refundable for partial months, except where the law requires otherwise.</li>
+        <li>If we change prices, we’ll tell you at least 30 days before the change applies to you.</li>
+        <li>Prices don’t include taxes; you’re responsible for any that apply.</li>
+      </ul>
+    </section>
+
+    <section id="your-data">
+      <h2>5. Your data</h2>
+      <p>You own the data you bring to Sentri, including connected store data, uploaded spreadsheets, your answers to the business assessment, projects, notes and chats with Sentri AI.</p>
+      <p>You give us permission to store and process that data only to run Sentri for you: to show it in your dashboard, calculate insights and alerts, write your emails and reports, and answer your questions. That permission ends when your data is deleted.</p>
+      <p>Make sure you have the right to share any data you bring, including information about your own customers.</p>
+    </section>
+
+    <section id="market-data">
+      <h2>6. Competitor and market data</h2>
+      <p>Competitor tracking reads information that stores publish openly, such as product listings, prices and stock status. We also use public sources such as news and search-interest data. This information belongs to its owners. Sentri shows it to help you make decisions; use it lawfully, and don’t republish it as your own.</p>
+      <p>Public sources can be incomplete, delayed or wrong, and product matches between your catalog and a competitor’s are automatic. Sentri’s alerts show how confident each match is, but check anything important before acting on it.</p>
+    </section>
+
+    <section id="ai">
+      <h2>7. AI features</h2>
+      <p>Sentri AI, written summaries and AI opportunity estimates are produced by an AI model working from your data and public information. AI can make mistakes. Treat its output as a starting point, not professional financial, legal or tax advice.</p>
+      <p>Workflows that send emails or create tasks only do so in the way you set them up, and the ones that ask for approval wait for it.</p>
+    </section>
+
+    <section id="use">
+      <h2>8. Acceptable use</h2>
+      <p>Please don’t:</p>
+      <ul>
+        <li>break the law, or use Sentri to infringe anyone’s rights;</li>
+        <li>try to access other workspaces, get around security or limits, or disrupt the service;</li>
+        <li>copy, resell or reverse engineer Sentri, or use it to build a competing product;</li>
+        <li>upload malicious code or data you don’t have the right to share.</li>
+      </ul>
+      <p>We may suspend accounts that break these rules, and we’ll tell you why unless the law prevents it.</p>
+    </section>
+
+    <section id="third-party">
+      <h2>9. Connected services</h2>
+      <p>When you connect a platform such as Shopify, WooCommerce or BigCommerce, its own terms also apply. You can disconnect at any time. We aren’t responsible for outages or changes at those platforms, but we’ll do our best to keep connections working.</p>
+    </section>
+
+    <section id="ending">
+      <h2>10. Cancelling and closing accounts</h2>
+      <p>You can stop using Sentri and cancel at any time. To close your workspace and have its data deleted, <a href="/#contact">contact us</a>. We’ll delete it from Sentri’s systems, except anything we’re legally required to keep, such as billing records.</p>
+      <p>We may end the service for an account that seriously or repeatedly breaks these terms, or if we stop offering Sentri. If we stop offering it, we’ll give reasonable notice so you can save what you need first.</p>
+    </section>
+
+    <section id="disclaimers">
+      <h2>11. Disclaimers</h2>
+      <p class="caps">Sentri is provided “as is” and “as available”. To the extent the law allows, we don’t promise it will be uninterrupted or error-free, or that any insight, estimate or recommendation will produce a particular result. Business decisions you make using Sentri are yours.</p>
+    </section>
+
+    <section id="liability">
+      <h2>12. Limits on liability</h2>
+      <p class="caps">To the extent the law allows, Sentri isn’t liable for indirect or consequential losses, such as lost profits, revenue or data, and our total liability for any claim relating to Sentri is limited to the fees you paid us in the 12 months before the claim. Nothing in these terms limits liability that can’t be limited by law.</p>
+    </section>
+
+    <section id="changes">
+      <h2>13. Changes to these terms</h2>
+      <p>If we change these terms, we’ll update the date at the top. For material changes we’ll tell you by email or in the app at least 30 days before they take effect. If you keep using Sentri after that, the new terms apply.</p>
+    </section>
+
+    <section id="law">
+      <h2>14. Governing law</h2>
+      <p>These terms are governed by the laws of the State of California, without regard to its conflict-of-law rules. Disputes will be handled in the state or federal courts in Los Angeles County, California, unless the law where you are says otherwise.</p>
+    </section>
+
+    <section id="contact">
+      <h2>15. Contact</h2>
+      <p>Questions about these terms or your data? Use the <a href="/#contact">contact form</a> and we’ll get back to you.</p>
+    </section>
+
+    <section class="promise" id="your-data-promise" aria-labelledby="promise-h">
+      <h2 id="promise-h">Our promise about your data</h2>
+      <p class="big">We never sell your data. We only store and use it to run Sentri for you, and we don’t use it for anything else without your permission.</p>
+      <p style="margin-top:12px">To run Sentri, your data passes through a small number of services that work on our behalf. Each one only handles it to provide that part of Sentri:</p>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>Service</th><th>What it does for Sentri</th></tr></thead>
+          <tbody>
+            <tr><td>Supabase</td><td>Stores your workspace data and handles sign-in</td></tr>
+            <tr><td>Vercel</td><td>Hosts the app and runs its daily jobs</td></tr>
+            <tr><td>Anthropic</td><td>Runs Sentri AI and writes summaries. Under its commercial terms, Anthropic doesn’t use this data to train its models.</td></tr>
+            <tr><td>Resend</td><td>Delivers Sentri’s emails</td></tr>
+            <tr><td>Platforms you connect</td><td>Shopify, WooCommerce or BigCommerce send us your store data when you connect them</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:12px">Only the people in your workspace can see your data. You can ask us at any time to delete it.</p>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="/"><img class="brand-logo" src="img/sentri-logo-white.png" alt="Sentri" width="105" height="32"></a>
+    <span>© 2026 Sentri</span>
+    <nav aria-label="Footer"><a href="/">Home</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a><a href="/#contact">Contact</a><a href="/terms">Terms</a></nav>
+  </div>
+</footer>
+</body>
+</html>
