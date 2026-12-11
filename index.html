@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion');}catch(e){}</script>
 <style>
 :root {
   --navy: #101b2d; --navy-2: #16243b; --navy-line: rgba(255,255,255,.09);
@@ -291,6 +292,57 @@ footer a:hover { color: #fff; }
 .su-load[hidden] { display: none; }
 body.su-open { overflow: hidden; }
 @media (max-width: 600px) { .su-modal { padding: 0; } .su-panel { width: 100%; height: 100dvh; border-radius: 0; } }
+
+/* ── Motion: smooth entrances, reveals on scroll and soft hovers. Off for anyone who prefers reduced motion. ── */
+:root { --ease: cubic-bezier(.22,.8,.24,1); }
+.btn { transition: background .2s var(--ease), border-color .2s var(--ease), color .2s var(--ease), transform .2s var(--ease), box-shadow .25s var(--ease); }
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 22px -12px rgba(57,120,232,.8); }
+.btn:active { transform: translateY(0) scale(.98); }
+.nav { transition: background .3s var(--ease), box-shadow .3s var(--ease); }
+.nav.scrolled { background: rgba(16,27,45,.985); box-shadow: 0 8px 24px -16px rgba(0,0,0,.6); }
+.nav-links a, .link-signin, footer a { transition: color .2s var(--ease); }
+.nav-links a { position: relative; }
+.nav-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; border-radius: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease); }
+.nav-links a:hover::after, .nav-links a.on::after { transform: scaleX(1); }
+.nav-links a.on { color: #fff; }
+.pillars a.pillar { transition: border-color .25s var(--ease), transform .3s var(--ease), box-shadow .3s var(--ease); }
+.pillars a.pillar:hover { box-shadow: 0 18px 40px -26px rgba(16,27,45,.35); }
+.plan, .step { transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .25s var(--ease); }
+.plan:hover { transform: translateY(-4px); box-shadow: 0 26px 50px -30px rgba(16,27,45,.35); }
+.plan-full:hover { box-shadow: 0 30px 60px -28px rgba(57,120,232,.55); }
+.step:hover { transform: translateY(-3px); border-color: rgba(255,255,255,.18); }
+.frame { transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
+.faq summary { transition: color .2s var(--ease); }
+.faq summary:hover { color: var(--accent); }
+.faq summary::after { transition: transform .3s var(--ease), top .3s var(--ease); }
+@media (prefers-reduced-motion: no-preference) {
+  html.motion .hero-copy > *, html.motion .shot { opacity: 0; animation: rise .9s var(--ease) forwards; }
+  html.motion .hero-copy > :nth-child(1) { animation-delay: .05s; }
+  html.motion .hero-copy > :nth-child(2) { animation-delay: .17s; }
+  html.motion .hero-copy > :nth-child(3) { animation-delay: .29s; }
+  html.motion .hero-copy > :nth-child(4) { animation-delay: .39s; }
+  html.motion .hero-copy > :nth-child(5) { animation-delay: .47s; }
+  html.motion .shot { animation: riseBig 1.2s var(--ease) .45s forwards; }
+  html.motion .nav { animation: navIn .7s var(--ease) both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  @keyframes riseBig { from { opacity: 0; transform: translateY(48px) scale(.97); } to { opacity: 1; transform: none; } }
+  @keyframes navIn { from { opacity: 0; transform: translateY(-100%); } to { opacity: 1; transform: none; } }
+  html.motion .rv { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--ease) var(--d, 0s), transform .8s var(--ease) var(--d, 0s); }
+  html.motion .rv.rv-zoom { transform: translateY(36px) scale(.97); }
+  html.motion .rv.rv-left { transform: translateX(-28px); }
+  html.motion .rv.rv-right { transform: translateX(28px); }
+  html.motion .rv.in { opacity: 1; transform: none; }
+  .faq details[open] p { animation: rise .45s var(--ease); }
+  .su-modal:not([hidden]) { animation: fadeIn .25s ease both; }
+  .su-modal:not([hidden]) .su-panel { animation: panelIn .4s var(--ease) both; }
+  .su-modal.closing { animation: fadeOut .2s ease both; }
+  .su-modal.closing .su-panel { animation: panelOut .2s ease both; }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes fadeOut { from { opacity: 1; } to { opacity: 0; } }
+  @keyframes panelIn { from { opacity: 0; transform: translateY(24px) scale(.97); } to { opacity: 1; transform: none; } }
+  @keyframes panelOut { to { opacity: 0; transform: translateY(12px) scale(.98); } }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
@@ -586,7 +638,12 @@ body.su-open { overflow: hidden; }
     else if (plan && frame.contentWindow) frame.contentWindow.postMessage({ sentriPlan: plan }, APP); /* already open once: just switch the plan */
     modal.hidden = false; document.body.classList.add('su-open'); document.getElementById('su-x').focus();
   }
-  function close() { modal.hidden = true; document.body.classList.remove('su-open'); if (last) last.focus(); }
+  function close() {
+    if (modal.hidden || modal.classList.contains('closing')) return;
+    const done = () => { modal.classList.remove('closing'); modal.hidden = true; document.body.classList.remove('su-open'); if (last) last.focus(); };
+    if (!document.documentElement.classList.contains('motion')) return done();
+    modal.classList.add('closing'); setTimeout(done, 200);
+  }
   document.querySelectorAll('a[href$="#signup"]').forEach(a => a.addEventListener('click', open));
   document.getElementById('su-x').addEventListener('click', close);
   modal.addEventListener('click', e => { if (e.target === modal) close(); });
@@ -603,6 +660,33 @@ f.addEventListener('submit', async e => {
   } catch (er) { msg.className = 'form-msg err'; msg.textContent = 'That didn’t send. Please try again in a moment.'; }
   finally { btn.disabled = false; }
 });
+
+/* Motion: reveal sections as they scroll in, nav shadow once scrolled, current section in the nav */
+(function () {
+  const root = document.documentElement, nav = document.querySelector('.nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 8);
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+  if (!root.classList.contains('motion') || !('IntersectionObserver' in window)) return;
+  const groups = [
+    ['.sec-head', ''], ['.pillars > *', ''], ['.feature .f-copy', 'rv-left'], ['.feature.flip .f-copy', 'rv-right'], ['.feature .frame', 'rv-zoom'],
+    ['.pr-row', ''], ['.vchain > *', ''], ['.steps > *', ''], ['.plans > *', 'rv-zoom'], ['.plans-note', ''], ['.band-note', ''],
+    ['.faq details', ''], ['.contact > *', ''], ['.insight-row', ''], ['.insight-steps > *', ''], ['.trio > *', ''], ['.sources', '']];
+  const seen = new Set();
+  groups.forEach(([sel, extra]) => document.querySelectorAll(sel).forEach(el => {
+    if (seen.has(el) || el.closest('.hero')) return; seen.add(el);
+    const sibs = el.parentElement ? [...el.parentElement.children].filter(c => c.matches(sel)) : [el];
+    el.classList.add('rv'); if (extra) el.classList.add(extra);
+    el.style.setProperty('--d', Math.min(sibs.indexOf(el), 6) * 0.08 + 's');
+  }));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  seen.forEach(el => io.observe(el));
+  /* anything already on screen at load shows straight away */
+  requestAnimationFrame(() => seen.forEach(el => { const r = el.getBoundingClientRect(); if (r.top < innerHeight * 0.92 && r.bottom > 0) el.classList.add('in'); }));
+  /* highlight the nav link for the section in view */
+  const links = [...document.querySelectorAll('.nav-links a[href^="#"]')], secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+  secs.forEach(x => so.observe(x));
+})();
 </script>
 </body>
 </html>
